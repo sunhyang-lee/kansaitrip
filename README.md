@@ -1,0 +1,2 @@
+# kansaitrip
+moon kansai
